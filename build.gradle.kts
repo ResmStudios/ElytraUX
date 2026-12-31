@@ -72,6 +72,7 @@ dependencies {
     implementation(libs.fabric.loader)
 
     implementation("net.fabricmc.fabric-api:fabric-api:$fabricApiVersion")
+    implementation("maven.modrinth:pXciMYpV:RDyihKHr") // ReLib version 0.1.1+26.1
 }
 
 tasks.processResources {
