@@ -30,8 +30,6 @@ public class ElytraUXClient implements ClientModInitializer {
             boolean isPlayerFlying = player.isFallFlying();
 
             while (keyJump.consumeClick() && flyingTime > STOP_PROTECTION_TICKS) {
-                if (!isPlayerFlying) continue;
-
                 player.stopFallFlying();
                 player.connection.send(new ServerboundPlayerCommandPacket(
                         player,
