@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}+${minecraftVersion}",
+  "name": "${name}",
+  "description": "${description}",
+  "license": "${license}",
+  "authors": [
+    "${author}"
+  ],
+  "contact": {
+    "homepage": "https://github.com/ResmStudios/ElytraUX",
+    "source": "https://github.com/ResmStudios/ElytraUX",
+    "issues": "https://github.com/ResmStudios/ElytraUX/issues"
+  },
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "io.github.resmstudios.elytraux.ElytraUX"
+    ],
+    "client": [
+      "io.github.resmstudios.elytraux.client.ElytraUXClient"
+    ]
+  },
+  "depends": {
+    "minecraft": ">=${minecraftVersion}",
+    "java": "~${javaVersion}",
+    "fabric-api": ">=${fabricApiVersion}"
+  }
+}
