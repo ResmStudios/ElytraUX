@@ -4,6 +4,7 @@
   "version": "${version}+${minecraftVersion}",
   "name": "${name}",
   "description": "${description}",
+  "icon": "assets/${id}/icon.png",
   "license": "${license}",
   "authors": [
     "${author}"
